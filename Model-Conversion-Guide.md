@@ -10,3 +10,5 @@
 - Configure your vehicle's attributes as desired.
 - Make sure your wheel suspensions are correctly set. Follow the infographic guides above.
 - Make sure the pivot point of every model is at a place where it makes sense (the middle) and not far from the center, as this can ocassionaly cause the models to weld with an offset. To fix this, ungroup and regroup models. Try this with the Decorative.Body, Gun, Turret, Base and Misc models.
+
+This guide is still WIP. As time goes, we will improve the documentation for the system.
